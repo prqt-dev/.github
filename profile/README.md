@@ -49,4 +49,6 @@ With more to come.
 
 ## Join the private beta
 
-PRQT is in private beta for teams on GitHub. Drop us a line at [quality@prqt.dev](mailto:quality@prqt.dev) if you're interested.
+PRQT is in private beta for teams on GitHub. GitLab and BitBucket available soon.
+
+Drop us a line at [quality@prqt.dev](mailto:quality@prqt.dev) if you're interested.
