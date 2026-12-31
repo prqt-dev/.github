@@ -42,6 +42,8 @@ Connect your codebase to various tools, to trigger certain actions or processes 
   - No analytics.
   - No upsell.
   - **No source code is ever stored or saved by PRQT.**
+- Cloud-based code analysis runners, or self-host your own runners on your infrastructure. Your choice.
+- Self-hoster analysis runners can run behind a firewall, no open ports required. They only make outgoing secure connections to PRQT.
 
 ## Join the private beta
 
