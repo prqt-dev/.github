@@ -12,19 +12,37 @@ PRQT checks every pull request against the standards your team sets, whether a p
 - **Quality:** does the change add new issues or overly complex code?
 - **Security:** does it bring in risky code, exposed secrets or vulnerable packages?
 - **Tests:** what ran, what failed and what's flaky?
+- **Agentic Readiness:** is your codebase in best health for AI-led development?
 
 Every repository gets grades from A to F, so you can see where to improve next.
 
 ## Built for people and their agents
 
-Connect Claude Code, Codex and other agents to PRQT over MCP. They can see what's holding a pull request back, fix it and check again.
+Connect Claude Code, Codex and other agents to PRQT over MCP. They can see what's holding a pull request back, fix it automatically and check again.
 
 ## Languages
 
 PHP, JavaScript, TypeScript, Python, Rust, Swift, Kotlin, Java, C#, C, C++ and Bash.
 
+## Connections
+
+Connect your codebase to various tools, to trigger certain actions or processes via PRQT.
+
+- **Messages:** send a chat notification via Slack, Telegram, Discord, Telegram and others based on certain triggers (e.g. 'critical' security issue appearing)
+- **Issues:** will log an issue to your projects' backlog in Jira, Trello, Linear and GitHub, with supporting information.
+- **Software Factories:** will pass full context of a quality/security/coverage/test issue or drop in standards, then pass to your software factory of choice for an AI agent to pickup
+- **Metrics:** allow you to expose stats, metrics and grades from your codebase to Prometheus/Grafana
+
+## Built for your convenience
+
+- Works with your existing code linters and their config files. Nothing locks you into PRQT.
+- Complements and bolsters your current Git-based workflow.
+- Respects your privacy and intellectual property of your codebases:
+  - No tracking.
+  - No analytics.
+  - No upsell.
+  - **No source code is ever stored or saved by PRQT.**
+
 ## Join the private beta
 
-PRQT is in private beta for teams on GitHub. [Apply for the beta](https://prqt.dev/contact?about=beta)
-
-[Website](https://prqt.dev) · [Docs](https://prqt.dev/docs) · [Get in touch](https://prqt.dev/contact)
+PRQT is in private beta for teams on GitHub. Drop us a line at [quality@prqt.dev](mailto:quality@prqt.dev) if you're interested.
