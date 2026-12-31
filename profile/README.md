@@ -20,19 +20,6 @@ Every repository gets grades from A to F, so you can see where to improve next.
 
 Connect Claude Code, Codex and other agents to PRQT over MCP. They can see what's holding a pull request back, fix it automatically and check again.
 
-## Languages
-
-PHP, JavaScript, TypeScript, Python, Rust, Swift, Kotlin, Java, C#, C, C++ and Bash.
-
-## Connections
-
-Connect your codebase to various tools, to trigger certain actions or processes via PRQT.
-
-- **Messages:** send a chat notification via Slack, Telegram, Discord, Telegram and others based on certain triggers (e.g. 'critical' security issue appearing)
-- **Issues:** will log an issue to your projects' backlog in Jira, Trello, Linear and GitHub, with supporting information.
-- **Software Factories:** will pass full context of a quality/security/coverage/test issue or drop in standards, then pass to your software factory of choice for an AI agent to pickup
-- **Metrics:** allow you to expose stats, metrics and grades from your codebase to Prometheus/Grafana
-
 ## Built for your convenience
 
 - Works with your existing code linters and their config files. Nothing locks you into PRQT.
@@ -44,6 +31,21 @@ Connect your codebase to various tools, to trigger certain actions or processes 
   - **No source code is ever stored or saved by PRQT.**
 - Cloud-based code analysis runners, or self-host your own runners on your infrastructure. Your choice.
 - Self-hoster analysis runners can run behind a firewall, no open ports required. They only make outgoing secure connections to PRQT.
+
+## Connect your tools, via PRQT
+
+Connect your codebase to various tools, to trigger certain actions or processes via PRQT.
+
+- **Messages:** send a chat notification via Slack, Telegram, Discord, Telegram and others based on certain triggers (e.g. 'critical' security issue appearing)
+- **Issues:** will log an issue to your projects' backlog in Jira, Trello, Linear and GitHub, with supporting information.
+- **Software Factories:** will pass full context of a quality/security/coverage/test issue or drop in standards, then pass to your software factory of choice for an AI agent to pickup
+- **Metrics:** allow you to expose stats, metrics and grades from your codebase to Prometheus/Grafana
+
+## Languages
+
+PHP, JavaScript, TypeScript, Python, Rust, Swift, Kotlin, Java, C#, C, C++ and Bash.
+
+With more to come.
 
 ## Join the private beta
 
