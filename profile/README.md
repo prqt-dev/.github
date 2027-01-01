@@ -2,9 +2,13 @@
 
 # PRQT: Pull Request Quality Tracker
 
+### _Your agents write the code. PRQT keeps it honest._
+
 **Know a pull request is good before you merge it.**
 
 PRQT checks every pull request against the standards your team sets, whether a person or an AI agent wrote it. The results appear as checks on GitHub, where you already review.
+
+Ensuring seamless code quality, test validation and security checks for the agentic development era.
 
 ## What it checks
 
